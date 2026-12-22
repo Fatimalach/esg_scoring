@@ -1,0 +1,22 @@
+[project]
+name = "esg-scoring"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy", "pandas", "pandera[pandas]", "pyyaml", "scikit-learn", "joblib",
+    "mlflow", "streamlit", "plotly", "fastapi", "uvicorn", "pydantic",
+    "sqlalchemy", "psycopg[binary]", "httpx", "selenium", "openpyxl",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
